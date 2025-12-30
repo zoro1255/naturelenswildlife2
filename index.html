@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NatureLens</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <h1>🌿 NatureLens</h1>
+  <p>Scan Plants • Animals • Fish</p>
+</header>
+
+<main class="container">
+
+  <section class="camera-card">
+    <video id="video" autoplay playsinline></video>
+    <button id="capture">📸 Scan</button>
+  </section>
+
+  <section class="mode-switch">
+    <button id="easyBtn" class="active">Easy Mode</button>
+    <button id="advBtn">Advanced Mode</button>
+  </section>
+
+  <section id="result" class="result-card">
+    <h2>🔍 Ready to Scan</h2>
+    <p>Point your camera at a plant or animal.</p>
+  </section>
+
+  <section class="history-card">
+    <h3>📜 Scan History</h3>
+    <ul id="history"></ul>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2025 NatureLens • Built by <strong>Atharva</strong></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
